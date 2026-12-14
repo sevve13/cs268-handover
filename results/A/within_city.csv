@@ -1,0 +1,7 @@
+experiment,model,d1_f1,d2_f1
+reproduction,gbc,0.5638,0.3506
+reproduction,stacked_lstm,0.4247,0.2408
+ablation,baseline_17,0.4201,0.1331
+ablation,baseline_plus_signal_gaps,0.3945,0.2197
+ablation,baseline_plus_signal_trends,0.4862,0.0996
+chronological_tuning,signal_gap_lstm,0.4717,0.3909

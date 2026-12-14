@@ -1,0 +1,10 @@
+{
+  "epochs": 12,
+  "fit_windows": 3087,
+  "fit_positive_windows": 403,
+  "validation_windows": 10266,
+  "lr": 0.001,
+  "dropout": 0.2,
+  "seed": 42,
+  "training_seconds": 86.3
+}

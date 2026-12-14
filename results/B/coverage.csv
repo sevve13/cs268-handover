@@ -1,0 +1,17 @@
+dataset,band,period,usable_windows,positive_windows
+D1,all,train,165268,3617
+D1,all,test,31308,786
+D1,n260,train,0,0
+D1,n260,test,0,0
+D1,n261,train,54784,1062
+D1,n261,test,12756,201
+D1,n5,train,0,0
+D1,n5,test,0,0
+D2,all,train,69641,4555
+D2,all,test,89634,3551
+D2,n260,train,10685,107
+D2,n260,test,9507,93
+D2,n261,train,17685,177
+D2,n261,test,10988,112
+D2,n5,train,29224,546
+D2,n5,test,23518,366

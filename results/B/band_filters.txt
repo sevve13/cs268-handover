@@ -1,0 +1,1 @@
+Both CSVs: nr_band in n260/n261/n5, technology=NSA for all band-specific raw observations. Same group throughout 40 bins. Split on changes of band, technology, or gaps >200 ms. No route identifiers supplied. Bins are 50 ms; forward fill max 4 within group. See coverage.csv for counts. Pooled runs include LTE and NSA. Target is any LTE or NR handover.
